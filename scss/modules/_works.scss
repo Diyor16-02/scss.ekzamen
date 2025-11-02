@@ -1,0 +1,42 @@
+.works {
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 30px;
+    background-color: $bg-section;
+}
+.works__title {
+    @include TextStyle($FW:900, $FS:48px, $LH:100%, $LS:0%, $Clr:$clr-white, $MB:0px);
+    padding-bottom: 30px;
+    width: 790px;
+    padding-left: 250px;
+}
+.works__text {
+    @include TextStyle($FW:400, $FS:14px, $LH:100%, $LS:0%, $Clr:$text-clr, $MB:0px);
+    width: 790px;
+    margin: 0 auto;
+    padding-bottom: 30px;
+}
+.works__btn {
+    width: 245px;
+    height: 55px;
+    background: $btn-bg;
+    border: none;
+    @include TextStyle($FW:900, $FS:18px, $LH:100%, $LS:0%, $Clr:$clr-white, $MB:0px);
+    @include Display($items:center, $justify:center, $gap:0px);
+    padding: 39px 11px;
+    cursor: pointer;
+    margin: auto;
+    margin-top: 30px;
+    border-radius: 3px;
+    margin-bottom: 179px;
+    &:hover{
+        background: transparent;
+        border: solid 1px $btn-bg;
+        color: $btn-bg;
+    }
+
+}
+
+.works__btn-icon {
+    height: 18px;
+}

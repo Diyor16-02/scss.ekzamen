@@ -1,0 +1,77 @@
+.features {
+    padding: 100px 0;
+    @include Display($items:start, $justify:center, $gap:0px);
+    background-color: $bg-section2;
+}
+.features__cards {
+    @include Display($items:start, $justify:start, $gap:30px);
+}
+.features__card {
+    width: 380px;
+    height: 213px;
+    text-align: center;
+}
+.features__title {
+    @include TextStyle($FW:900, $FS:20px, $LH:100%, $LS:0%, $Clr:$clr-white, $MB:0px);
+    padding-bottom: 15px;
+}
+.features__text {
+    @include TextStyle($FW:400, $FS:14px, $LH:100%, $LS:0%, $Clr:$text-clr, $MB:0px);
+    margin: 0;
+    padding: 0 15px;
+}
+.pets {
+    text-align: center;
+    background-color: $bg-section;
+}
+.pets__title {
+    padding-top: 100px;
+    padding-bottom: 35px;
+    @include TextStyle($FW:900, $FS:48px, $LH:100%, $LS:0%, $Clr:$text-clr, $MB:0px);
+    width: 790px;
+    margin: 0 auto;
+}
+.pets__carousel {
+    @include Display($items:center, $justify:center, $gap:15px);
+    padding-bottom: 70px;
+}
+.pets__arrow {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+.pets__track {
+    display: grid;
+    grid-template-columns: repeat(4, 277px);
+    gap: 30px;
+    overflow: hidden;
+}
+.pets__item {
+    width: 277px;
+    height: 399px;
+}
+.pets__img {     
+    border-radius: 5px;
+    object-fit: cover;
+}
+.pets__btn {
+    @include TextStyle($FW:900, $FS:18px, $LH:100%, $LS:0%, $Clr:$clr-white, $MB:0px);
+    @include Display($items:center, $justify:start, $gap:0px);
+    width: 300px;
+    height: 55px;
+    background: $btn-bg;
+    border: none;
+    margin: auto;
+    cursor: pointer;
+    padding: 20px;
+    border-radius: 3px;
+    &:hover{
+        background: transparent;
+        border: solid 1px $btn-bg;
+        color: $btn-bg;
+    }
+}
+.sct{
+    height: 139px;
+    background-color: $bg-section;
+}

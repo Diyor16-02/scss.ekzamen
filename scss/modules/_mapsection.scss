@@ -1,0 +1,65 @@
+.map-section {
+   padding-top: 100px;
+   background: $bg-section2;
+}
+.map-section__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+.map-section__title {
+    @include TextStyle($FW:900, $FS:48px, $LH:100%, $LS:0%, $Clr:$clr-white, $MB:100px);
+}
+.map-section__wrapper {
+    position: relative;
+    margin: 0 auto;
+}
+.map-section__image {
+    width: 1200px;
+    height: 498px;
+    object-fit: cover;
+  }
+.map-section__card {
+    position: absolute;
+    width: 436px;
+    height: 149px;
+    left: -100px;
+    bottom: 200px;
+    background: $bg-section;
+    color: $text-clr;
+    border-radius: 8px;
+    @include Display($items:center, $justify:start, $gap:0px);
+    padding: 15px;
+    box-sizing: border-box;
+    text-align: start;
+    box-shadow: 2px #060C4626;
+  }
+.map-section__card-image {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 15px;
+}
+  .map-section__card-title {
+    @include TextStyle($FW:700, $FS:18px, $LH:100%, $LS:0%, $Clr:$text-clr, $MB:5px);
+}
+.map-section__card-text {
+    font-size: 14px;
+} 
+.map-section__button {
+    margin-top: 64px;
+    padding: 16px 48px;
+    @include TextStyle($FW:900, $FS:18px, $LH:100%, $LS:0%, $Clr:$text-clr, $MB:50px);
+    background: $btn-bg;
+    border: none;
+    border-radius: 3px;
+    color: $text-clr;
+    margin-bottom: 100px;
+    cursor: pointer;
+    &:hover{
+        background: transparent;
+        border: solid 1px $btn-bg;
+        color: $btn-bg;
+  }
+}

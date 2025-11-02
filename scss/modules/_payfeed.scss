@@ -1,0 +1,89 @@
+.pay-feed {
+    background: $bg-section2;
+  }
+.pay-feed {
+    padding-top: 70px;
+    padding-bottom: 30px;
+    text-align: center;
+  }
+.pay-feed__title {
+    @include TextStyle($FW:900, $FS:48px, $LH:100%, $LS:0%, $Clr:$clr-white, $MB:0px);
+    margin: 0;
+  }
+.pay-feed__subtitle {
+    @include TextStyle($FW:400, $FS:14px, $LH:100%, $LS:0%, $Clr:$text-clr, $MB:0px);
+    margin-top: 30px;
+}
+.pay-feed__image-box {
+    margin-top: 30px;
+}
+.pay-feed__image {
+    width: 100%;
+    height: auto;
+}
+.pay-feed__button {
+    @include TextStyle($FW:900, $FS:18px, $LH:100%, $LS:0%, $Clr:$clr-white, $MB:0px);
+    margin-top: 60px;
+    padding: 16px 88px;
+    background: $btn-bg;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    &:hover{
+        background: transparent;
+        border: solid 1px $btn-bg;
+        color: $btn-bg;
+    }
+  }
+.testimonials {
+    background: $bg-section;
+  }
+.testimonials {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    text-align: center;
+}
+.testimonials__title {
+    @include TextStyle($FW:900, $FS:48px, $LH:100%, $LS:0%, $Clr:$text-clr, $MB:50px);
+}
+  
+.testimonials__cards {
+    @include Display($items:center, $justify:center, $gap:30px);
+}
+.card {
+    width: 585px;
+    height: 310px;
+    background: $card-clr;
+    border-radius: 5px;
+    text-align: center;
+    box-sizing: border-box;
+  }
+.card__img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    margin-top: 47px;
+}
+.card__name {
+    @include TextStyle($FW:700, $FS:20px, $LH:100%, $LS:0%, $Clr:$text-clr, $MB:17px);
+}
+.card__text {
+    @include TextStyle($FW:400, $FS:14px, $LH:100%, $LS:0%, $Clr:$text-clr, $MB:17px); 
+    text-align: start;
+    padding: 0 73px;
+}
+.testimonials__button {
+    margin-top: 64px;
+    padding: 16px 48px;
+    @include TextStyle($FW:900, $FS:18px, $LH:100%, $LS:0%, $Clr:$text-clr, $MB:50px);
+    background: $btn-bg;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    &:hover{
+        background: transparent;
+        border: solid 1px $btn-bg;
+        color: $btn-bg;
+    }
+}

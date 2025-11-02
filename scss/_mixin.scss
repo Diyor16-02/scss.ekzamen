@@ -1,0 +1,14 @@
+@mixin Display($items, $justify, $gap){
+    display: flex;
+    align-items: $items;
+    justify-content: $justify;
+    gap: $gap;
+}
+@mixin TextStyle($FW, $FS, $LH, $LS, $Clr, $MB){
+    font-weight: $FW;
+    font-size: $FS;
+    line-height: $LH;
+    letter-spacing: $LS;
+    color: $Clr;
+    margin-bottom: $MB;
+}

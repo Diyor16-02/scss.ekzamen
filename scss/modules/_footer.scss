@@ -1,0 +1,107 @@
+.footer {
+    background: $bg-section;
+    padding: 40px 0;
+    color: $text-clr;
+}
+.footer__top {
+    @include Display($items:center, $justify:space-between, $gap:0px);
+    margin-bottom: 73px;
+  }
+.footer__nav {
+    display: flex;
+    gap: 73px;
+  }
+.footer__nav-link {
+    font-size: 18px;
+    color: $text-clr;
+    text-decoration: none;
+    &:hover{
+        @include TextStyle($FW:500, $FS:18px, $LH:100%, $LS:0%, $Clr:$btn-bg, $MB:0px);
+    }
+}
+.footer__button {
+    @include TextStyle($FW:900, $FS:18px, $LH:100%, $LS:0%, $Clr:$clr-white, $MB:0px);
+    width: 245px;
+    height: 55px;
+    background: $btn-bg;
+    border: none;
+    padding: 11px;
+    cursor: pointer;
+    border-radius: 3px;
+    &:hover{
+        background: transparent;
+        border: solid 1px $btn-bg;
+        color: $btn-bg;
+    }
+  }
+.footer__content {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+  }
+.footer__form {
+    width: 45%;
+  }
+.footer__form-title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 25px;
+  }
+.footer__label {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+.footer__input, .footer__textarea {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #666;
+    padding: 10px 0;
+    margin-top: 5px;
+    font-size: 16px;
+  }
+.footer__textarea {
+    height: 110px;
+    resize: none;
+    border: 1px solid #666;
+    padding: 10px;
+  }
+.footer__checkbox {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    margin: 15px 0 30px;
+    gap: 10px;
+  }
+.footer__send {
+    background: transparent;
+    border: none;
+    color: $text-clr;
+    font-size: 16px;
+    cursor: pointer;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+.footer__info {
+    width: 35%;
+  }
+.footer__info-title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 15px;
+  }
+.footer__info-text {
+    margin-bottom: 15px;
+    color: $text-clr;
+  }
+.footer__socials {
+    @include Display($items:start, $justify:start, $gap:15px);
+}
+.footer__copy {
+    margin-top: 50px;
+    color: $text-clr;
+    font-size: 14px;
+    border-top: 1px solid #555;
+    padding-top: 20px;
+  }
